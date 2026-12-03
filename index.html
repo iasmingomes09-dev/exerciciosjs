@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Atividade de JavaScript</title>
+</head>
+<body>
+
+    <h1>Exercícios de JavaScript</h1>
+
+    <h2>Exercício 1 - Objeto Livro</h2>
+    <script>
+        const livro = {
+            titulo: "Dom Casmurro",
+            autor: "Machado de Assis",
+            paginas: 256,
+            resumo: function() {
+                return `${this.titulo} foi escrito por ${this.autor} e possui ${this.paginas} páginas.`;
+            }
+        };
+
+        document.write(livro.resumo());
+    </script>
+
+    <h2>Exercício 2 - Arrays</h2>
+    <script>
+        const nums = [1, 2, 3, 4, 5];
+        const original = [...nums];
+
+        nums.shift();
+        nums.pop();
+        nums.unshift(0);
+        nums.push(6);
+
+        console.log("Original:", original);
+        console.log("Resultante:", nums);
+
+        document.write("Original: " + original + "<br>");
+        document.write("Resultante: " + nums);
+    </script>
+
+    <h2>Exercício 3 - ForEach</h2>
+    <script>
+        const frutas = ["maçã", "banana", "laranja"];
+
+        frutas.forEach(function(fruta, indice) {
+            document.write(`Fruta ${indice}: ${fruta}<br>`);
+        });
+    </script>
+
+    <h2>Exercício 4 - Set</h2>
+    <script>
+        const valores = [1, 2, 2, 3, 4, 4, 5];
+
+        const conjunto = new Set(valores);
+        const resultado = [...conjunto];
+
+        document.write("Array sem duplicados: " + resultado);
+    </script>
+
+</body>
+</html>
+
